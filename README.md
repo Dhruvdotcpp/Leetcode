@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0217-contains-duplicate) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0229-majority-element-ii) |
@@ -126,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
