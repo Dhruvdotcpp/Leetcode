@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Ordered Set
 |  |
 | ------- |
+| [0220-contains-duplicate-iii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0732-my-calendar-iii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0732-my-calendar-iii) |
 ## Sorting
 |  |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0217-contains-duplicate) |
+| [0220-contains-duplicate-iii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -96,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0220-contains-duplicate-iii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0347-top-k-frequent-elements](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
@@ -148,4 +152,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0220-contains-duplicate-iii) |
 <!---LeetCode Topics End-->
