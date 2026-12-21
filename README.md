@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1711-count-good-meals](https://github.com/Dhruvdotcpp/Leetcode/tree/master/1711-count-good-meals) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2270-number-of-ways-to-split-array](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2270-number-of-ways-to-split-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1310-xor-queries-of-a-subarray](https://github.com/Dhruvdotcpp/Leetcode/tree/master/1310-xor-queries-of-a-subarray) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/Dhruvdotcpp/Leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1480-running-sum-of-1d-array](https://github.com/Dhruvdotcpp/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [2270-number-of-ways-to-split-array](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2270-number-of-ways-to-split-array) |
 ## Binary Search
 |  |
 | ------- |
