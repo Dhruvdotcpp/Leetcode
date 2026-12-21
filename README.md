@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1711-count-good-meals](https://github.com/Dhruvdotcpp/Leetcode/tree/master/1711-count-good-meals) |
 | [1732-find-the-highest-altitude](https://github.com/Dhruvdotcpp/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2090-k-radius-subarray-averages](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2090-k-radius-subarray-averages) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2270-number-of-ways-to-split-array](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2270-number-of-ways-to-split-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0220-contains-duplicate-iii) |
+| [2090-k-radius-subarray-averages](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2090-k-radius-subarray-averages) |
 ## Quicksort
 |  |
 | ------- |
