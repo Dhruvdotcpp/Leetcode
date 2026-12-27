@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2574-left-and-right-sum-differences](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [2845-count-of-interesting-subarrays](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2845-count-of-interesting-subarrays) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 ## Hash Table
 |  |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1711-count-good-meals](https://github.com/Dhruvdotcpp/Leetcode/tree/master/1711-count-good-meals) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2845-count-of-interesting-subarrays](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2845-count-of-interesting-subarrays) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 ## Prefix Sum
 |  |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Dhruvdotcpp/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2270-number-of-ways-to-split-array](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2270-number-of-ways-to-split-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2574-left-and-right-sum-differences) |
+| [2845-count-of-interesting-subarrays](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2845-count-of-interesting-subarrays) |
 ## Binary Search
 |  |
 | ------- |
