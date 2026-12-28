@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2381-shifting-letters-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2381-shifting-letters-ii) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2536-increment-submatrices-by-one](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2536-increment-submatrices-by-one) |
 | [2574-left-and-right-sum-differences](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2845-count-of-interesting-subarrays](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2845-count-of-interesting-subarrays) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2270-number-of-ways-to-split-array](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2270-number-of-ways-to-split-array) |
 | [2381-shifting-letters-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2381-shifting-letters-ii) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [2536-increment-submatrices-by-one](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2536-increment-submatrices-by-one) |
 | [2574-left-and-right-sum-differences](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2845-count-of-interesting-subarrays](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2845-count-of-interesting-subarrays) |
 | [3355-zero-array-transformation-i](https://github.com/Dhruvdotcpp/Leetcode/tree/master/3355-zero-array-transformation-i) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [1314-matrix-block-sum](https://github.com/Dhruvdotcpp/Leetcode/tree/master/1314-matrix-block-sum) |
+| [2536-increment-submatrices-by-one](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2536-increment-submatrices-by-one) |
 ## Pigeonhole Principle
 |  |
 | ------- |
