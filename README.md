@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2845-count-of-interesting-subarrays](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2845-count-of-interesting-subarrays) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
+| [3355-zero-array-transformation-i](https://github.com/Dhruvdotcpp/Leetcode/tree/master/3355-zero-array-transformation-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2381-shifting-letters-ii](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2381-shifting-letters-ii) |
 | [2574-left-and-right-sum-differences](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2845-count-of-interesting-subarrays](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2845-count-of-interesting-subarrays) |
+| [3355-zero-array-transformation-i](https://github.com/Dhruvdotcpp/Leetcode/tree/master/3355-zero-array-transformation-i) |
 ## Binary Search
 |  |
 | ------- |
