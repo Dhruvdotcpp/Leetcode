@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
@@ -316,4 +318,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Dhruvdotcpp/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Dhruvdotcpp/Leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
